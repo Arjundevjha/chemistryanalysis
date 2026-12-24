@@ -1,0 +1,28 @@
+# Heavy study assets (PDFs, notes, past papers, syllabuses)
+notes/
+papers/
+syllabus/
+*.pdf
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Next.js / Vercel build & local files
+node_modules/
+.next/
+out/
+.vercel/
+.env*
+*.tsbuildinfo
+
+# Local agent handoff & graphify artifacts
+handoff.md
+graphify-out/

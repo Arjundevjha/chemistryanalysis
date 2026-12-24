@@ -1,0 +1,1726 @@
+{
+  "meta": {
+    "total_strategies": 16,
+    "total_examples": 32,
+    "total_questions_scanned": 2783,
+    "direct_match_pct": 88.2,
+    "canonical_exam_sets": 259,
+    "notes_chapters_mined": 20,
+    "unique_example_schools": 9,
+    "note": "Empirical strategy census scanned across all canonical H2 Chemistry (9729 & 9476) Paper 1, Paper 2 & Paper 3 exam questions (2021\u20132025 A-Level & 2022\u20132026 JC prelims)."
+  },
+  "pillars": [
+    {
+      "id": "physical",
+      "roman": "I",
+      "name": "Physical & Quantitative Mastery",
+      "description": "Stoichiometry/back-titration, Hess & Born-Haber cycles, kinetics rate laws, and ICE equilibrium calculations.",
+      "color": "#1F7A9E"
+    },
+    {
+      "id": "inorganic",
+      "roman": "II",
+      "name": "Structure, Aqueous & Inorganic",
+      "description": "VSEPR/IMF structure-property arguments, buffer/titration/Ksp aqueous equilibria, E\u00b0 electrochemistry, and Periodicity/Transition elements.",
+      "color": "#B08A2E"
+    },
+    {
+      "id": "organic",
+      "roman": "III",
+      "name": "Organic Mechanisms & Reactivity",
+      "description": "Curly-arrow mechanisms (FRS, EA, ES, SN1/SN2, NA), acidity/basicity electronic effects, and distinguishing chemical tests.",
+      "color": "#5C8534"
+    },
+    {
+      "id": "synthesis",
+      "roman": "IV",
+      "name": "Elucidation, Synthesis & Polymers",
+      "description": "Multi-step organic synthesis routing, unknown structure elucidation (DBE + functional clues), stereochemistry, and 9476 polymer analysis.",
+      "color": "#8A5BA6"
+    }
+  ],
+  "strategies": [
+    {
+      "id": "S01",
+      "pillar": "physical",
+      "title": "Back-Titration, Redox Mole Ratio & Ideal Gas Pipeline",
+      "tagline": "Track the dilution factor (250/25 = 10\u00d7) on paper FIRST, balance redox half-equations by e\u207b transfer, and convert to SI units for pV = nRT.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "3 The Gaseous State",
+        "6 Mole Concept & Stoichiometry"
+      ],
+      "trigger_cues": [
+        "Sample dissolved to 250 cm\u00b3, 25.0 cm\u00b3 aliquot titrated against KMnO\u2084 or Na\u2082S\u2082O\u2083.",
+        "Find oxidation state of an unknown metal/ion or molar mass M_r via pV = (m/M_r)RT."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Draw a 1-line flow arrow tracking aliquots (e.g. 25.0 cm\u00b3 \u2192 \u00d710 \u2192 250 cm\u00b3) so you NEVER miss a dilution factor.",
+        "Step 2 \u2014 Balance oxidation/reduction half-equations (atoms \u2192 O via H\u2082O \u2192 H via H\u207a \u2192 charge via e\u207b) to lock the mole ratio.",
+        "Step 3 \u2014 For back-titration: n(reacted) = n(initial excess) \u2212 n(unreacted titrated).",
+        "Step 4 \u2014 For pV = nRT: convert P \u2192 Pa, V \u2192 m\u00b3 (\u00f710\u2076 from cm\u00b3), T \u2192 K (+273), R = 8.31 J mol\u207b\u00b9 K\u207b\u00b9."
+      ],
+      "mark_scheme_rules": [
+        "Always keep 4\u20135 s.f. in intermediate working and round final answers to 3 s.f. (unless data dictates otherwise).",
+        "Show the mole ratio explicitly (e.g. n(MnO\u2084\u207b) : n(Fe\u00b2\u207a) = 1 : 5) to secure method marks."
+      ],
+      "common_traps": [
+        "Forgetting the 250/25 = 10 dilution multiplier in volumetric analysis.",
+        "Plugging kPa or dm\u00b3 directly into pV = nRT with R = 8.31."
+      ],
+      "examples": [
+        {
+          "id": "S01-E1",
+          "source": "RI 2024 Prelim P2 Q1",
+          "school": "RI",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 1,
+          "topic": "Mole Concept & Stoichiometry",
+          "marks": 4,
+          "qp_file": "JCs/RI/2024/RI_2024_P2_QP.pdf",
+          "ans_file": "JCs/RI/2024/RI_2024_P2_Ans.pdf",
+          "question": "A 1.50 g impure sample of FeSO\u2084\u00b77H\u2082O (M_r = 277.9) is dissolved to make 250 cm\u00b3 of solution. A 25.0 cm\u00b3 portion requires 21.40 cm\u00b3 of 0.00400 mol dm\u207b\u00b3 acidified KMnO\u2084. Calculate the percentage purity of the sample.",
+          "solution_steps": [
+            "n(MnO\u2084\u207b) = (21.40/1000) \u00d7 0.00400 = 8.560 \u00d7 10\u207b\u2075 mol. [M1]",
+            "Since MnO\u2084\u207b + 5Fe\u00b2\u207a + 8H\u207a \u2192 Mn\u00b2\u207a + 5Fe\u00b3\u207a + 4H\u2082O, n(Fe\u00b2\u207a in 25.0 cm\u00b3) = 5 \u00d7 8.560 \u00d7 10\u207b\u2075 = 4.280 \u00d7 10\u207b\u2074 mol. [M1]",
+            "In 250 cm\u00b3: n(FeSO\u2084\u00b77H\u2082O) = 4.280 \u00d7 10\u207b\u2074 \u00d7 (250/25.0) = 4.280 \u00d7 10\u207b\u00b3 mol \u21d2 mass = 4.280 \u00d7 10\u207b\u00b3 \u00d7 277.9 = 1.189 g. [M1]",
+            "Percentage purity = (1.189 / 1.50) \u00d7 100% = 79.3% (3 s.f.). [A1]"
+          ],
+          "final_answer": "79.3%",
+          "examiner_note": "Always sanity-check that % purity lies in (0%, 100%] \u2014 an answer >100% immediately flags a missed dilution or mole-ratio slip."
+        },
+        {
+          "id": "S01-E2",
+          "source": "HCI 2025 Prelim P1 Q4",
+          "school": "HCI",
+          "year": 2025,
+          "paper": "P1",
+          "question_num": 4,
+          "topic": "The Gaseous State",
+          "marks": 1,
+          "qp_file": "JCs/HCI/2025/HCI_2025_P1_QP.pdf",
+          "ans_file": "JCs/HCI/2025/HCI_2025_P1_Ans.pdf",
+          "question": "A 0.450 g sample of a volatile liquid vaporises completely at 100 \u00b0C and 101 kPa to occupy 190 cm\u00b3. What is its molar mass M_r?",
+          "solution_steps": [
+            "Convert to SI: P = 101 \u00d7 10\u00b3 Pa, V = 190 \u00d7 10\u207b\u2076 m\u00b3, T = 373 K. [M1]",
+            "M_r = mRT / (PV) = (0.450 \u00d7 8.31 \u00d7 373) / (101000 \u00d7 190 \u00d7 10\u207b\u2076) = 1394.8 / 19.19 = 72.7 g mol\u207b\u00b9. [A1]"
+          ],
+          "final_answer": "72.7 g mol\u207b\u00b9",
+          "examiner_note": "Watch for the classic trap of using T = 100 instead of 373 K or forgetting 10\u207b\u2076 on cm\u00b3."
+        }
+      ],
+      "pillar_name": "Physical & Quantitative Mastery",
+      "pillar_roman": "I",
+      "pillar_color": "#1F7A9E",
+      "stats": {
+        "primary_count": 407,
+        "appearance_count": 537,
+        "share_pct": 19.3,
+        "by_paper": {
+          "P1": 270,
+          "P2": 142,
+          "P3": 125
+        },
+        "by_source": {
+          "alevel": 27,
+          "jc": 510
+        },
+        "top_topics": [
+          {
+            "name": "Mole Concept & Stoichiometry",
+            "count": 101
+          },
+          {
+            "name": "The Gaseous State",
+            "count": 78
+          },
+          {
+            "name": "Acid-Base Equilibria",
+            "count": 55
+          }
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "pillar": "physical",
+      "title": "Hess's Law, Born-Haber Cycles & \u0394G = \u0394H \u2212 T\u0394S",
+      "tagline": "Include ALL state symbols on every energy cycle arrow, keep \u0394H in kJ mol\u207b\u00b9 and \u0394S in J mol\u207b\u00b9 K\u207b\u00b9 (\u00f71000!), and never drop stoichiometric multipliers.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "7 Chemical Energetics & Thermodynamics"
+      ],
+      "trigger_cues": [
+        "Construct a Born-Haber / energy cycle to calculate lattice energy, \u0394H_sol, or \u0394H_f.",
+        "Determine temperature range for thermodynamic spontaneity using \u0394G\u00b0 = \u0394H\u00b0 \u2212 T\u0394S\u00b0."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Write the target equation with exact state symbols at the top/bottom of the cycle.",
+        "Step 2 \u2014 Apply Hess's Law: \u0394H_rxn = \u03a3\u0394H_f(prod) \u2212 \u03a3\u0394H_f(react) = \u03a3\u0394H_c(react) \u2212 \u03a3\u0394H_c(prod) = \u03a3BE(broken) \u2212 \u03a3BE(formed).",
+        "Step 3 \u2014 For \u0394G\u00b0 = \u0394H\u00b0 \u2212 T\u0394S\u00b0: convert \u0394S\u00b0 from J mol\u207b\u00b9 K\u207b\u00b9 to kJ mol\u207b\u00b9 K\u207b\u00b9 (\u00f71000); spontaneity requires \u0394G\u00b0 < 0.",
+        "Step 4 \u2014 To compare lattice energies qualitatively, cite |LE| \u221d |q\u207aq\u207b| / (r\u207a + r\u207b) with exact ionic charges and radii."
+      ],
+      "mark_scheme_rules": [
+        "Every species in a Born-Haber cycle or Hess energy level diagram MUST carry state symbols (s), (l), (g), or (aq).",
+        "Always state the sign (+ or \u2212) explicitly on every enthalpy/Gibbs answer."
+      ],
+      "common_traps": [
+        "Forgetting to divide \u0394S\u00b0 by 1000 before subtracting T\u0394S\u00b0 from \u0394H\u00b0 (off by 1000\u00d7!).",
+        "Using \u0394H_at(Cl\u2082) \u00d7 2 vs BE(Cl\u2013Cl) \u00d7 1 incorrectly (\u0394H_at is per mole of gaseous ATOMS formed!)."
+      ],
+      "examples": [
+        {
+          "id": "S02-E1",
+          "source": "A-Level 2023 P2 Q2",
+          "school": "A-Level",
+          "year": 2023,
+          "paper": "P2",
+          "question_num": 2,
+          "topic": "Chemical Energetics",
+          "marks": 4,
+          "qp_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "question": "Given \u0394H_f\u00b0(MgO(s)) = \u2212602, \u0394H_at\u00b0(Mg) = +148, \u0394H_at\u00b0(O) = +249, 1st+2nd IE(Mg) = +2187, 1st+2nd EA(O) = +657 kJ mol\u207b\u00b9. Calculate the lattice energy of MgO(s).",
+          "solution_steps": [
+            "By Hess's Law: \u0394H_f\u00b0(MgO) = \u0394H_at(Mg) + \u0394H_at(O) + IE\u2081 + IE\u2082 + EA\u2081 + EA\u2082 + LE. [M1]",
+            "\u2212602 = 148 + 249 + 2187 + 657 + LE \u21d2 \u2212602 = +3241 + LE. [M1]",
+            "LE = \u2212602 \u2212 3241 = \u22123843 kJ mol\u207b\u00b9 (exothermic). [M1 A1]"
+          ],
+          "final_answer": "LE = \u22123843 kJ mol\u207b\u00b9",
+          "examiner_note": "Lattice energy of an ionic solid is ALWAYS strongly exothermic (negative).",
+          "diagram_id": "chem_energy_cycle"
+        },
+        {
+          "id": "S02-E2",
+          "source": "VJC 2025 Prelim P3 Q1",
+          "school": "VJC",
+          "year": 2025,
+          "paper": "P3",
+          "question_num": 1,
+          "topic": "Chemical Energetics",
+          "marks": 3,
+          "qp_file": "JCs/VJC/2025/VJC_2025_P3_QP.pdf",
+          "ans_file": "JCs/VJC/2025/VJC_2025_P3_Ans.pdf",
+          "question": "For CaCO\u2083(s) \u2192 CaO(s) + CO\u2082(g), \u0394H\u00b0 = +178 kJ mol\u207b\u00b9 and \u0394S\u00b0 = +161 J mol\u207b\u00b9 K\u207b\u00b9. Find the minimum temperature at which decomposition becomes spontaneous.",
+          "solution_steps": [
+            "Spontaneous when \u0394G\u00b0 = \u0394H\u00b0 \u2212 T\u0394S\u00b0 < 0. [B1]",
+            "Convert \u0394S\u00b0 = +0.161 kJ mol\u207b\u00b9 K\u207b\u00b9 \u21d2 178 \u2212 T(0.161) < 0. [M1]",
+            "T > 178 / 0.161 = 1105.6 K \u21d2 minimum T = 1106 K (or 833 \u00b0C). [A1]"
+          ],
+          "final_answer": "T > 1106 K (833 \u00b0C)",
+          "examiner_note": "Also note the standard assumption: \u0394H\u00b0 and \u0394S\u00b0 are assumed constant with temperature."
+        }
+      ],
+      "pillar_name": "Physical & Quantitative Mastery",
+      "pillar_roman": "I",
+      "pillar_color": "#1F7A9E",
+      "stats": {
+        "primary_count": 366,
+        "appearance_count": 442,
+        "share_pct": 15.9,
+        "by_paper": {
+          "P1": 234,
+          "P2": 94,
+          "P3": 114
+        },
+        "by_source": {
+          "alevel": 25,
+          "jc": 417
+        },
+        "top_topics": [
+          {
+            "name": "Chemical Energetics",
+            "count": 273
+          },
+          {
+            "name": "Chemical Equilibria",
+            "count": 31
+          },
+          {
+            "name": "Transition Elements",
+            "count": 24
+          }
+        ]
+      }
+    },
+    {
+      "id": "S03",
+      "pillar": "physical",
+      "title": "Kinetics Rate-Law Inspection, Half-Life & Boltzmann Curves",
+      "tagline": "Use constant half-life to prove 1st-order immediately, derive rate laws from the RDS by eliminating intermediates, and anchor Boltzmann curves at (0, 0).",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "8 Reaction Kinetics"
+      ],
+      "trigger_cues": [
+        "Initial-rates table or concentration-time graph asking for order of reaction and rate constant k (with units!).",
+        "Propose/verify a mechanism consistent with rate = k[A][B], or sketch Boltzmann curves for T\u2082 > T\u2081 / catalyst."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Inspection method: pick two experiments where only [A] changes, compare ratio (r\u2082/r\u2081) = ([A]\u2082/[A]\u2081)^m.",
+        "Step 2 \u2014 Graph method: measure two consecutive half-lives t_(1/2); if constant, 1st order with k = ln 2 / t_(1/2).",
+        "Step 3 \u2014 Mechanism verification: write rate = k[RDS reactants]; if an intermediate appears, substitute from fast pre-equilibrium K = [Int]/[Reactants].",
+        "Step 4 \u2014 Boltzmann explanation: higher T shifts peak right & lower \u2192 significantly larger proportion of molecules with E \u2265 E_a \u2192 higher frequency of effective collisions."
+      ],
+      "mark_scheme_rules": [
+        "Never say 'more collisions' alone\u2014write 'higher FREQUENCY of effective collisions'!",
+        "Always deduce the exact units of k (e.g. mol\u207b\u00b9 dm\u00b3 s\u207b\u00b9 for 2nd order overall)."
+      ],
+      "common_traps": [
+        "Drawing a Boltzmann curve that does not start at (0, 0) or touches the x-axis at high E.",
+        "Leaving an unstable intermediate inside the final rate equation."
+      ],
+      "examples": [
+        {
+          "id": "S03-E1",
+          "source": "A-Level 2024 P2 Q3",
+          "school": "A-Level",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 3,
+          "topic": "Reaction Kinetics",
+          "marks": 4,
+          "qp_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "ans_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "question": "A first-order decomposition of H\u2082O\u2082 has a constant half-life of 240 s. Calculate the rate constant k (with units) and the fraction of H\u2082O\u2082 remaining after 720 s.",
+          "solution_steps": [
+            "Since t_(1/2) = 240 s is constant, reaction is 1st order wrt H\u2082O\u2082. [B1]",
+            "k = ln 2 / t_(1/2) = 0.6931 / 240 = 2.89 \u00d7 10\u207b\u00b3 s\u207b\u00b9. [M1 A1]",
+            "Number of half-lives = 720 / 240 = 3 \u21d2 fraction remaining = (1/2)\u00b3 = 1/8 = 0.125. [A1]"
+          ],
+          "final_answer": "k = 2.89 \u00d7 10\u207b\u00b3 s\u207b\u00b9; fraction remaining = 1/8 (12.5%)",
+          "examiner_note": "Checking if t is an integer multiple of t_(1/2) saves time and avoids calculator rounding error.",
+          "diagram_id": "chem_boltzmann_curve"
+        },
+        {
+          "id": "S03-E2",
+          "source": "NYJC 2024 Prelim P3 Q2",
+          "school": "NYJC",
+          "year": 2024,
+          "paper": "P3",
+          "question_num": 2,
+          "topic": "Reaction Kinetics",
+          "marks": 3,
+          "qp_file": "JCs/NYJC/2024/NYJC_2024_P3_QP.pdf",
+          "ans_file": "JCs/NYJC/2024/NYJC_2024_P3_Ans.pdf",
+          "question": "For 2NO + O\u2082 \u2192 2NO\u2082, the rate equation is rate = k[NO]\u00b2[O\u2082]. Show that the mechanism: Step 1 (fast eqm): 2NO \u21cc N\u2082O\u2082; Step 2 (slow): N\u2082O\u2082 + O\u2082 \u2192 2NO\u2082 is consistent with the rate law.",
+          "solution_steps": [
+            "From slow step (RDS): rate = k\u2082[N\u2082O\u2082][O\u2082]. [M1]",
+            "From fast pre-equilibrium Step 1: K_c = [N\u2082O\u2082] / [NO]\u00b2 \u21d2 [N\u2082O\u2082] = K_c[NO]\u00b2. [M1]",
+            "Substitute into RDS: rate = k\u2082K_c[NO]\u00b2[O\u2082] = k[NO]\u00b2[O\u2082], matching the experimental rate law. [A1]"
+          ],
+          "final_answer": "rate = k\u2082K_c[NO]\u00b2[O\u2082] = k[NO]\u00b2[O\u2082]",
+          "examiner_note": "Also check that summing the elementary steps reproduces the overall stoichiometric equation."
+        }
+      ],
+      "pillar_name": "Physical & Quantitative Mastery",
+      "pillar_roman": "I",
+      "pillar_color": "#1F7A9E",
+      "stats": {
+        "primary_count": 270,
+        "appearance_count": 400,
+        "share_pct": 14.4,
+        "by_paper": {
+          "P1": 238,
+          "P2": 79,
+          "P3": 83
+        },
+        "by_source": {
+          "alevel": 16,
+          "jc": 384
+        },
+        "top_topics": [
+          {
+            "name": "Reaction Kinetics",
+            "count": 188
+          },
+          {
+            "name": "Chemical Equilibria",
+            "count": 35
+          },
+          {
+            "name": "Chemical Energetics",
+            "count": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "S04",
+      "pillar": "physical",
+      "title": "ICE-Table Equilibria (Kc / Kp) & Le Chatelier Arguments",
+      "tagline": "Build a clean Initial\u2013Change\u2013Equilibrium (ICE) table in moles, divide by V for Kc or multiply P_total by mole fraction for Kp.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "9 Chemical Equilibria"
+      ],
+      "trigger_cues": [
+        "Given initial moles and degree of dissociation \u03b1 (or equilibrium pressure), calculate Kc or Kp.",
+        "Predict and explain the effect of changing temperature, pressure, or adding an inert gas at constant V vs constant P."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Construct ICE table strictly in MOLES using stoichiometry (e.g. \u2212x, +2x).",
+        "Step 2 \u2014 For Kc: divide equilibrium moles by vessel volume V (dm\u00b3); omit pure solids/liquids. For Kp: compute total gas moles n_tot, then P_i = (n_i / n_tot) P_tot.",
+        "Step 3 \u2014 Le Chatelier template: 'When [stress] is imposed, by Le Chatelier's Principle, position of equilibrium shifts [left/right] to [counteract stress], favouring the [endo/exo or fewer/more gas moles] reaction.'",
+        "Step 4 \u2014 Remember: ONLY temperature changes the numerical value of Kc / Kp!"
+      ],
+      "mark_scheme_rules": [
+        "State exact units of Kc (e.g. mol dm\u207b\u00b3) or Kp (e.g. atm or Pa) whenever \u0394n_gas \u2260 0.",
+        "For inert gas addition: constant V \u2192 no change in partial pressures \u2192 no shift; constant P \u2192 volume increases \u2192 shifts toward MORE gas moles."
+      ],
+      "common_traps": [
+        "Plugging moles directly into Kc without dividing by V when \u0394n \u2260 0!",
+        "Claiming pressure or a catalyst changes the value of Kp."
+      ],
+      "examples": [
+        {
+          "id": "S04-E1",
+          "source": "DHS 2024 Prelim P2 Q3",
+          "school": "DHS",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 3,
+          "topic": "Chemical Equilibria",
+          "marks": 4,
+          "qp_file": "JCs/DHS/2024/DHS_2024_P2_QP.pdf",
+          "ans_file": "JCs/DHS/2024/DHS_2024_P2_Ans.pdf",
+          "question": "1.00 mol of N\u2082O\u2084(g) is heated in a closed vessel at total pressure 2.00 atm until 40% dissociates: N\u2082O\u2084(g) \u21cc 2NO\u2082(g). Calculate Kp with units.",
+          "solution_steps": [
+            "ICE (mol): Initial N\u2082O\u2084 = 1.00, NO\u2082 = 0; Equil: N\u2082O\u2084 = 0.60, NO\u2082 = 0.80; n_tot = 1.40 mol. [M1]",
+            "Partial pressures: P(N\u2082O\u2084) = (0.60/1.40)\u00d72.00 = 0.8571 atm; P(NO\u2082) = (0.80/1.40)\u00d72.00 = 1.1429 atm. [M1]",
+            "Kp = P(NO\u2082)\u00b2 / P(N\u2082O\u2084) = (1.1429)\u00b2 / 0.8571 = 1.52 atm. [M1 A1]"
+          ],
+          "final_answer": "Kp = 1.52 atm",
+          "examiner_note": "Notice you do NOT need vessel volume V to find Kp when total pressure P_tot is given."
+        },
+        {
+          "id": "S04-E2",
+          "source": "EJC 2025 Prelim P1 Q11",
+          "school": "EJC",
+          "year": 2025,
+          "paper": "P1",
+          "question_num": 11,
+          "topic": "Chemical Equilibria",
+          "marks": 1,
+          "qp_file": "JCs/EJC/2025/EJC_2025_P1_QP.pdf",
+          "ans_file": "JCs/EJC/2025/EJC_2025_P1_Ans.pdf",
+          "question": "For N\u2082(g) + 3H\u2082(g) \u21cc 2NH\u2083(g) (\u0394H < 0), which change increases BOTH the rate of forward reaction AND the equilibrium yield of NH\u2083?",
+          "solution_steps": [
+            "Increasing total pressure increases gas concentrations (faster forward rate) AND shifts equilibrium to the side with fewer gas moles (4 \u2192 2, higher NH\u2083 yield). [B1]"
+          ],
+          "final_answer": "Increasing total pressure at constant temperature",
+          "examiner_note": "Increasing T speeds up the rate but lowers NH\u2083 yield (exothermic); a catalyst speeds up rate without changing yield."
+        }
+      ],
+      "pillar_name": "Physical & Quantitative Mastery",
+      "pillar_roman": "I",
+      "pillar_color": "#1F7A9E",
+      "stats": {
+        "primary_count": 88,
+        "appearance_count": 165,
+        "share_pct": 5.9,
+        "by_paper": {
+          "P1": 86,
+          "P2": 36,
+          "P3": 43
+        },
+        "by_source": {
+          "alevel": 14,
+          "jc": 151
+        },
+        "top_topics": [
+          {
+            "name": "Chemical Equilibria",
+            "count": 95
+          },
+          {
+            "name": "Chemical Energetics",
+            "count": 11
+          },
+          {
+            "name": "Transition Elements",
+            "count": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "S05",
+      "pillar": "inorganic",
+      "title": "Structure\u2013Bonding\u2013Property & VSEPR Argument Template",
+      "tagline": "Every physical-property explanation MUST follow the 4-part chain: Structure \u2192 Type of bonds/IMFs broken \u2192 Energy comparison \u2192 Melting/boiling point.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "1 Atomic Structure",
+        "2 Chemical Bonding"
+      ],
+      "trigger_cues": [
+        "Explain anomalies in 1st IE (Be/B, N/O), deduce shape & bond angle of an unfamiliar molecule/ion.",
+        "Account for the difference in boiling point, melting point, or solubility of two substances."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 VSEPR: count bond pairs (bp) and lone pairs (lp) around the central atom; state 'electron pairs arrange as far apart as possible to minimise repulsion', with lp\u2013lp > lp\u2013bp > bp\u2013bp.",
+        "Step 2 \u2014 Structure-Property 4-step chain: (1) State structure (giant ionic/covalent/metallic vs simple molecular), (2) Name exact bonds/IMFs overcome (id\u2013id, pd\u2013pd, H-bonds, ionic, covalent), (3) Compare strength (electron cloud size / extensiveness of H-bonds / |q\u207aq\u207b|/(r\u207a+r\u207b)), (4) Conclude more/less energy needed to overcome.",
+        "Step 3 \u2014 1st IE anomalies: Group 2\u219213 (np electron further/higher energy than ns); Group 15\u219216 (inter-electronic repulsion between paired electrons in same np orbital)."
+      ],
+      "mark_scheme_rules": [
+        "NEVER say 'covalent bonds are broken' when melting/boiling simple molecular substances like I\u2082, H\u2082O, or ethanol!",
+        "For H\u2082O vs HF boiling point, cite AVERAGE number of H-bonds per molecule (2 for H\u2082O vs 1 for HF), not just polarity."
+      ],
+      "common_traps": [
+        "Using 'van der Waals forces' vaguely instead of specifying instantaneous dipole\u2013induced dipole (id\u2013id) or permanent dipole\u2013permanent dipole (pd\u2013pd).",
+        "Forgetting to subtract/add electrons for polyatomic ion charge (e.g. ICl\u2084\u207b has 7 + 4 + 1 = 12 e\u207b \u2192 4 bp, 2 lp \u2192 square planar)."
+      ],
+      "examples": [
+        {
+          "id": "S05-E1",
+          "source": "A-Level 2023 P2 Q1",
+          "school": "A-Level",
+          "year": 2023,
+          "paper": "P2",
+          "question_num": 1,
+          "topic": "Chemical Bonding",
+          "marks": 3,
+          "qp_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "question": "State and explain the shape and bond angle of XeF\u2084.",
+          "solution_steps": [
+            "Xe (Group 18) has 8 valence e\u207b; 4 used in Xe\u2013F single bonds, leaving 4 bp + 2 lp = 6 electron pairs (octahedral electron geometry). [B1]",
+            "To minimise lp\u2013lp repulsion (lp\u2013lp > lp\u2013bp > bp\u2013bp), the 2 lone pairs occupy opposite (trans) axial positions. [B1]",
+            "Hence XeF\u2084 is square planar with F\u2013Xe\u2013F bond angle 90\u00b0. [B1]"
+          ],
+          "final_answer": "Square planar; 90\u00b0",
+          "examiner_note": "Always state the number of bond pairs AND lone pairs explicitly before naming the molecular shape."
+        },
+        {
+          "id": "S05-E2",
+          "source": "RI 2025 Prelim P2 Q2",
+          "school": "RI",
+          "year": 2025,
+          "paper": "P2",
+          "question_num": 2,
+          "topic": "Atomic Structure",
+          "marks": 3,
+          "qp_file": "JCs/RI/2025/RI_2025_P2_QP.pdf",
+          "ans_file": "JCs/RI/2025/RI_2025_P2_Ans.pdf",
+          "question": "Explain why the first ionisation energy of sulfur (1000 kJ mol\u207b\u00b9) is lower than that of phosphorus (1012 kJ mol\u207b\u00b9).",
+          "solution_steps": [
+            "P has [Ne]3s\u00b23p\u00b3 (three unpaired 3p electrons); S has [Ne]3s\u00b23p\u2074 (one pair of electrons in a 3p orbital). [B1]",
+            "Inter-electronic repulsion between the paired electrons in the same 3p orbital of S [B1] makes it easier (requires less energy) to remove one 3p electron from S than from P. [B1]"
+          ],
+          "final_answer": "Paired 3p-electron inter-electronic repulsion in S lowers 1st IE",
+          "examiner_note": "Specify 'paired electrons in the SAME 3p orbital' \u2014 vague mentions of 'more electrons' earn 0 marks."
+        }
+      ],
+      "pillar_name": "Structure, Aqueous & Inorganic",
+      "pillar_roman": "II",
+      "pillar_color": "#B08A2E",
+      "stats": {
+        "primary_count": 499,
+        "appearance_count": 668,
+        "share_pct": 24.0,
+        "by_paper": {
+          "P1": 414,
+          "P2": 150,
+          "P3": 104
+        },
+        "by_source": {
+          "alevel": 51,
+          "jc": 617
+        },
+        "top_topics": [
+          {
+            "name": "Atomic Structure",
+            "count": 215
+          },
+          {
+            "name": "Chemical Bonding",
+            "count": 172
+          },
+          {
+            "name": "Transition Elements",
+            "count": 58
+          }
+        ]
+      }
+    },
+    {
+      "id": "S06",
+      "pillar": "inorganic",
+      "title": "Aqueous Equilibria: Buffers, Titration Curves & Ksp",
+      "tagline": "Identify the exact species present in the flask FIRST (pure weak acid, buffer, salt hydrolysis, or excess strong base) before choosing the pH equation.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "10.1 Acid-Base Equilibria",
+        "10.2 Solubility Equilibria"
+      ],
+      "trigger_cues": [
+        "Calculate pH at initial, half-equivalence, equivalence, or buffer point; explain how a buffer resists pH change.",
+        "Calculate molar solubility in water vs in a common-ion solution, or test whether a precipitate forms (IP vs Ksp)."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Run stoichiometry first (moles of HA and OH\u207b) to classify the flask: (a) HA only \u2192 [H\u207a] = \u221a(Ka\u00b7c); (b) HA + A\u207b \u2192 Henderson-Hasselbalch pH = pKa + lg([A\u207b]/[HA]); (c) A\u207b only (equiv. pt) \u2192 Kb = Kw/Ka, [OH\u207b] = \u221a(Kb\u00b7c_salt).",
+        "Step 2 \u2014 Buffer action explanation: write BOTH ionic equations (A\u207b + H\u207a \u2192 HA and HA + OH\u207b \u2192 A\u207b + H\u2082O) and note large reservoirs keep [A\u207b]/[HA] \u2248 constant.",
+        "Step 3 \u2014 Ksp & Precipitation: recalculate [ion] AFTER mixing total volume V_tot = V\u2081 + V\u2082, compute Ionic Product (IP), and compare IP > Ksp (precipitate forms) vs IP \u2264 Ksp."
+      ],
+      "mark_scheme_rules": [
+        "In titration curve sketches, mark all 4 anchor coordinates: initial pH, Max Buffer Capacity (\u00bdV_eq, pH = pKa), Equivalence Point (V_eq, pH), and excess asymptote.",
+        "Always state the approximation [HA]_eqm \u2248 [HA]_init when using [H\u207a] = \u221a(Ka\u00b7c)."
+      ],
+      "common_traps": [
+        "Forgetting to divide moles by the NEW TOTAL VOLUME (V\u2081 + V\u2082) at the equivalence point or in Ksp mixing questions!",
+        "Using pKa instead of pKb = 14 \u2212 pKa for salt hydrolysis of A\u207b at equivalence."
+      ],
+      "examples": [
+        {
+          "id": "S06-E1",
+          "source": "A-Level 2024 P3 Q2",
+          "school": "A-Level",
+          "year": 2024,
+          "paper": "P3",
+          "question_num": 2,
+          "topic": "Acid-Base Equilibria",
+          "marks": 5,
+          "qp_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "ans_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "question": "25.0 cm\u00b3 of 0.100 mol dm\u207b\u00b3 CH\u2083COOH (Ka = 1.80 \u00d7 10\u207b\u2075 mol dm\u207b\u00b3) is titrated with 0.100 mol dm\u207b\u00b3 NaOH. Calculate the pH after adding (a) 12.5 cm\u00b3 and (b) 25.0 cm\u00b3 of NaOH.",
+          "solution_steps": [
+            "(a) At 12.5 cm\u00b3 (half-equivalence): n(HA) = n(A\u207b) \u21d2 maximum buffer capacity, so pH = pKa = \u2212lg(1.80 \u00d7 10\u207b\u2075) = 4.74. [M1 A1]",
+            "(b) At 25.0 cm\u00b3 (equivalence): total volume = 50.0 cm\u00b3, so [CH\u2083COO\u207b] = (0.00250)/(0.0500) = 0.0500 mol dm\u207b\u00b3. [B1]",
+            "Kb = Kw / Ka = 1.0\u00d710\u207b\u00b9\u2074 / 1.80\u00d710\u207b\u2075 = 5.56 \u00d7 10\u207b\u00b9\u2070 \u21d2 [OH\u207b] = \u221a(5.56\u00d710\u207b\u00b9\u2070 \u00d7 0.0500) = 5.27 \u00d7 10\u207b\u2076 mol dm\u207b\u00b3. [M1]",
+            "pOH = 5.28 \u21d2 pH = 14.00 \u2212 5.28 = 8.72 (> 7, use phenolphthalein). [A1]"
+          ],
+          "final_answer": "(a) pH = 4.74; (b) pH = 8.72",
+          "examiner_note": "Remember to halve [salt] when equal volumes of equimolar acid and base are mixed!",
+          "diagram_id": "chem_titration_buffer"
+        },
+        {
+          "id": "S06-E2",
+          "source": "HCI 2024 Prelim P2 Q4",
+          "school": "HCI",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 4,
+          "topic": "Solubility Equilibria",
+          "marks": 3,
+          "qp_file": "JCs/HCI/2024/HCI_2024_P2_QP.pdf",
+          "ans_file": "JCs/HCI/2024/HCI_2024_P2_Ans.pdf",
+          "question": "Ksp of Ag\u2082CrO\u2084 is 1.1 \u00d7 10\u207b\u00b9\u00b2 mol\u00b3 dm\u207b\u2079. Calculate its molar solubility in 0.10 mol dm\u207b\u00b3 AgNO\u2083(aq).",
+          "solution_steps": [
+            "Let solubility be s mol dm\u207b\u00b3 \u21d2 [Ag\u207a] = 0.10 + 2s \u2248 0.10 mol dm\u207b\u00b3 (common ion effect), [CrO\u2084\u00b2\u207b] = s. [M1]",
+            "Ksp = [Ag\u207a]\u00b2[CrO\u2084\u00b2\u207b] \u21d2 1.1 \u00d7 10\u207b\u00b9\u00b2 = (0.10)\u00b2(s). [M1]",
+            "s = 1.1 \u00d7 10\u207b\u00b9\u2070 mol dm\u207b\u00b3 (far lower than in pure water!). [A1]"
+          ],
+          "final_answer": "s = 1.1 \u00d7 10\u207b\u00b9\u2070 mol dm\u207b\u00b3",
+          "examiner_note": "Common-ion assumption (0.10 + 2s \u2248 0.10) is valid whenever s \u226a 0.10."
+        }
+      ],
+      "pillar_name": "Structure, Aqueous & Inorganic",
+      "pillar_roman": "II",
+      "pillar_color": "#B08A2E",
+      "stats": {
+        "primary_count": 187,
+        "appearance_count": 315,
+        "share_pct": 11.3,
+        "by_paper": {
+          "P1": 199,
+          "P2": 69,
+          "P3": 47
+        },
+        "by_source": {
+          "alevel": 16,
+          "jc": 299
+        },
+        "top_topics": [
+          {
+            "name": "Acid-Base Equilibria",
+            "count": 149
+          },
+          {
+            "name": "Solubility Equilibria",
+            "count": 69
+          },
+          {
+            "name": "Nitrogen Compounds",
+            "count": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "S07",
+      "pillar": "inorganic",
+      "title": "Electrochemistry: E\u00b0cell Feasibility & Faraday Electrolysis",
+      "tagline": "Compute E\u00b0cell = E\u00b0(red) \u2212 E\u00b0(ox) > 0 for spontaneity, remember kinetic/non-standard caveats, and use Q = It = n(e\u207b)F for electrolysis.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "12 Electrochemistry"
+      ],
+      "trigger_cues": [
+        "Use Data Booklet E\u00b0 values to predict whether a redox reaction is spontaneous; explain why a feasible reaction may not occur.",
+        "Calculate mass of metal deposited or volume of gas evolved during electrolysis with current I and time t."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Select the exact reduction and oxidation half-equations from the Data Booklet; compute E\u00b0cell = E\u00b0(cathode/red) \u2212 E\u00b0(anode/ox).",
+        "Step 2 \u2014 If E\u00b0cell > 0, reaction is thermodynamically feasible under standard conditions (298 K, 1 bar, 1.0 mol dm\u207b\u00b3); if no reaction is observed, cite high activation energy (kinetically slow) or non-standard conditions.",
+        "Step 3 \u2014 For electrolysis selective discharge: at cathode, species with MOST POSITIVE E\u00b0 is reduced; at anode, species with MOST NEGATIVE E\u00b0 is oxidised (watch for conc. Cl\u207b overpotential!).",
+        "Step 4 \u2014 Faraday quantitative chain: Q = It \u2192 n(e\u207b) = Q / 96500 \u2192 n(product) = n(e\u207b) / z."
+      ],
+      "mark_scheme_rules": [
+        "Never multiply E\u00b0 values by stoichiometric coefficients when balancing electrons!",
+        "Always quote E\u00b0 values to 2 decimal places with sign (e.g. +0.77 V, \u22120.44 V) from the Data Booklet."
+      ],
+      "common_traps": [
+        "Multiplying E\u00b0 by 2 when doubling a half-equation (E\u00b0 is an intensive property!).",
+        "Swapping anode and cathode polarity between galvanic cells (Anode \u2212) and electrolytic cells (Anode +)."
+      ],
+      "examples": [
+        {
+          "id": "S07-E1",
+          "source": "A-Level 2023 P3 Q3",
+          "school": "A-Level",
+          "year": 2023,
+          "paper": "P3",
+          "question_num": 3,
+          "topic": "Electrochemistry",
+          "marks": 4,
+          "qp_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "question": "A current of 2.50 A is passed through aqueous CuSO\u2084 for 32.0 minutes using inert graphite electrodes. Calculate the mass of copper deposited at the cathode (A_r(Cu) = 63.5, F = 96500 C mol\u207b\u00b9).",
+          "solution_steps": [
+            "Q = I \u00d7 t = 2.50 \u00d7 (32.0 \u00d7 60) = 4800 C. [M1]",
+            "n(e\u207b) = Q / F = 4800 / 96500 = 0.04974 mol. [M1]",
+            "Cathode: Cu\u00b2\u207a + 2e\u207b \u2192 Cu \u21d2 n(Cu) = 0.04974 / 2 = 0.02487 mol. [M1]",
+            "Mass of Cu = 0.02487 \u00d7 63.5 = 1.58 g (3 s.f.). [A1]"
+          ],
+          "final_answer": "1.58 g of Cu",
+          "examiner_note": "Convert minutes to seconds (\u00d760) and divide n(e\u207b) by 2 for Cu\u00b2\u207a.",
+          "diagram_id": "chem_electrochem_cell"
+        },
+        {
+          "id": "S07-E2",
+          "source": "TJC 2025 Prelim P2 Q4",
+          "school": "TJC",
+          "year": 2025,
+          "paper": "P2",
+          "question_num": 4,
+          "topic": "Electrochemistry",
+          "marks": 3,
+          "qp_file": "JCs/TJC/2025/TJC_2025_P2_QP.pdf",
+          "ans_file": "JCs/TJC/2025/TJC_2025_P2_QP_Ans.pdf",
+          "question": "Using E\u00b0(Fe\u00b3\u207a/Fe\u00b2\u207a) = +0.77 V and E\u00b0(I\u2082/I\u207b) = +0.54 V, predict whether Fe\u00b3\u207a oxidises I\u207b to I\u2082 and write the balanced ionic equation.",
+          "solution_steps": [
+            "Reduction: Fe\u00b3\u207a + e\u207b \u2192 Fe\u00b2\u207a (+0.77 V); Oxidation: 2I\u207b \u2192 I\u2082 + 2e\u207b (+0.54 V). [B1]",
+            "E\u00b0cell = +0.77 \u2212 (+0.54) = +0.23 V > 0 \u21d2 thermodynamically feasible (spontaneous). [M1]",
+            "Overall equation: 2Fe\u00b3\u207a(aq) + 2I\u207b(aq) \u2192 2Fe\u00b2\u207a(aq) + I\u2082(aq). [A1]"
+          ],
+          "final_answer": "E\u00b0cell = +0.23 V > 0 (spontaneous); 2Fe\u00b3\u207a + 2I\u207b \u2192 2Fe\u00b2\u207a + I\u2082",
+          "examiner_note": "Always state 'E\u00b0cell > 0, hence thermodynamically feasible' explicitly."
+        }
+      ],
+      "pillar_name": "Structure, Aqueous & Inorganic",
+      "pillar_roman": "II",
+      "pillar_color": "#B08A2E",
+      "stats": {
+        "primary_count": 138,
+        "appearance_count": 188,
+        "share_pct": 6.8,
+        "by_paper": {
+          "P1": 148,
+          "P2": 19,
+          "P3": 21
+        },
+        "by_source": {
+          "alevel": 13,
+          "jc": 175
+        },
+        "top_topics": [
+          {
+            "name": "Electrochemistry",
+            "count": 154
+          },
+          {
+            "name": "Transition Elements",
+            "count": 11
+          },
+          {
+            "name": "Chemical Energetics",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "S08",
+      "pillar": "inorganic",
+      "title": "Periodicity (P3/G2/G17) & Transition Element Complexes",
+      "tagline": "Anchor Period 3/Group 2 trends on charge density (q/r) and polarising power; anchor Transition Element colours on partially filled 3d splitting and d\u2013d transitions.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "5 The Periodic Table",
+        "13 Transition Elements"
+      ],
+      "trigger_cues": [
+        "Explain pH of Period 3 chlorides/oxides in water, thermal stability of Group 2 carbonates/nitrates, or Group 17 halide reactions with conc. H\u2082SO\u2084.",
+        "Explain why a transition metal complex is coloured (or why Zn\u00b2\u207a/Sc\u00b3\u207a is colourless), ligand exchange, or Fe\u00b2\u207a/Fe\u00b3\u207a catalysis of S\u2082O\u2088\u00b2\u207b + I\u207b."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Group 2 thermal stability: down Group 2, ionic radius r(M\u00b2\u207a) increases \u2192 charge density & polarising power decrease \u2192 distorts CO\u2083\u00b2\u207b/NO\u2083\u207b electron cloud less \u2192 C\u2013O/N\u2013O bonds weakened less \u2192 decomposition T increases.",
+        "Step 2 \u2014 Period 3 chlorides: NaCl (pH 7, hydration only), MgCl\u2082 (pH ~6.5, slight hydrolysis), AlCl\u2083 (pH ~3, high charge density Al\u00b3\u207a polarises H\u2082O O\u2013H bond), SiCl\u2084/PCl\u2085 (pH ~1\u20132, complete hydrolysis giving HCl).",
+        "Step 3 \u2014 Transition metal colour (4-point script): (1) Partially filled 3d subshell; (2) Ligands split degenerate 3d orbitals into two energy levels with gap \u0394E; (3) Electron absorbs visible light (\u0394E = hc/\u03bb) to undergo d\u2013d transition; (4) Complementary colour is transmitted/observed.",
+        "Step 4 \u2014 Homogeneous catalysis (e.g. Fe\u00b2\u207a/Fe\u00b3\u207a on S\u2082O\u2088\u00b2\u207b + I\u207b): show BOTH steps have E\u00b0cell > 0 and involve oppositely charged ions (lower E_a than two anions repelling!)."
+      ],
+      "mark_scheme_rules": [
+        "For Zn\u00b2\u207a (3d\u00b9\u2070) or Sc\u00b3\u207a (3d\u2070) colourlessness, explicitly state 'completely filled / empty 3d subshell, so NO d\u2013d transition is possible'.",
+        "In Group 2 thermal stability, always specify that the C\u2013O bond inside CO\u2083\u00b2\u207b is weakened (NOT the ionic bond!)."
+      ],
+      "common_traps": [
+        "Writing 'emits complementary colour' instead of 'transmits / reflects complementary colour'.",
+        "Claiming Group 2 carbonates become less stable down the group (the OPPOSITE is true!)."
+      ],
+      "examples": [
+        {
+          "id": "S08-E1",
+          "source": "A-Level 2022 P3 Q4",
+          "school": "A-Level",
+          "year": 2022,
+          "paper": "P3",
+          "question_num": 4,
+          "topic": "Transition Elements",
+          "marks": 4,
+          "qp_file": "A-Level/2022/ALevel_2022_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2022/ALevel_2022_P1-3_Ans_NJC.pdf",
+          "question": "Explain why [Cu(H\u2082O)\u2086]\u00b2\u207a is pale blue whereas [Cu(NH\u2083)\u2084(H\u2082O)\u2082]\u00b2\u207a is deep blue, and why Cu\u207a(aq) compounds are typically white.",
+          "solution_steps": [
+            "Cu\u00b2\u207a is [Ar]3d\u2079 (partially filled 3d); ligands split 3d orbitals into two levels separated by \u0394E. [B1]",
+            "A 3d electron absorbs visible light (\u0394E = hc/\u03bb) for a d\u2013d transition, transmitting the complementary colour. [B1]",
+            "NH\u2083 is a stronger-field ligand than H\u2082O, causing a different \u0394E split, so a different wavelength \u03bb is absorbed and a deeper blue is observed. [B1]",
+            "Cu\u207a is [Ar]3d\u00b9\u2070 (completely filled 3d subshell), so d\u2013d transition is impossible \u21d2 white/colourless. [B1]"
+          ],
+          "final_answer": "Different ligand-field \u0394E shifts absorbed \u03bb; Cu\u207a (3d\u00b9\u2070) has no d\u2013d transition",
+          "examiner_note": "Never omit 'partially filled 3d' and 'complementary colour transmitted'.",
+          "diagram_id": "chem_d_orbital_splitting"
+        },
+        {
+          "id": "S08-E2",
+          "source": "RI 2024 Prelim P2 Q3",
+          "school": "RI",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 3,
+          "topic": "The Periodic Table",
+          "marks": 3,
+          "qp_file": "JCs/RI/2024/RI_2024_P2_QP.pdf",
+          "ans_file": "JCs/RI/2024/RI_2024_P2_Ans.pdf",
+          "question": "Explain why MgCO\u2083 decomposes at a lower temperature than BaCO\u2083.",
+          "solution_steps": [
+            "Mg\u00b2\u207a has a smaller ionic radius than Ba\u00b2\u207a with the same 2+ charge, hence higher charge density and greater polarising power. [B1]",
+            "Mg\u00b2\u207a distorts the electron cloud of the large CO\u2083\u00b2\u207b anion to a greater extent, [B1] weakening the covalent C\u2013O bond more, so less thermal energy is needed for decomposition. [B1]"
+          ],
+          "final_answer": "Higher charge density of Mg\u00b2\u207a polarises CO\u2083\u00b2\u207b more strongly, weakening C\u2013O bond",
+          "examiner_note": "Keywords required: charge density, polarising power, distort electron cloud, weaken C\u2013O bond."
+        }
+      ],
+      "pillar_name": "Structure, Aqueous & Inorganic",
+      "pillar_roman": "II",
+      "pillar_color": "#B08A2E",
+      "stats": {
+        "primary_count": 143,
+        "appearance_count": 299,
+        "share_pct": 10.7,
+        "by_paper": {
+          "P1": 232,
+          "P2": 46,
+          "P3": 21
+        },
+        "by_source": {
+          "alevel": 10,
+          "jc": 289
+        },
+        "top_topics": [
+          {
+            "name": "Transition Elements",
+            "count": 107
+          },
+          {
+            "name": "The Periodic Table",
+            "count": 81
+          },
+          {
+            "name": "Atomic Structure",
+            "count": 42
+          }
+        ]
+      }
+    },
+    {
+      "id": "S09",
+      "pillar": "organic",
+      "title": "Core Organic Mechanisms (FRS, EA, ES, SN1/SN2, NA)",
+      "tagline": "Every mechanism mark depends on exact curly arrows (full-headed for 2e\u207b, half-headed for 1e\u207b), dipoles (\u03b4+/\u03b4\u2212), slow/fast labels, and intermediate charges.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.3 Organic Mechanisms",
+        "11.4\u201311.7 Core Functional Groups"
+      ],
+      "trigger_cues": [
+        "'Outline the mechanism for the reaction of...' (alkane + Br\u2082/UV, alkene + HBr, benzene + HNO\u2083/H\u2082SO\u2084, R\u2013X + OH\u207b, aldehyde + HCN/trace NaOH).",
+        "Explain major/minor product (Markovnikov) or stereochemical outcome (racemic vs inversion)."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Identify mechanism class by substrate: Alkane \u2192 FRS; Alkene \u2192 EA; Arene \u2192 ES; 1\u00b0 RX \u2192 SN2 (1-step inversion); 3\u00b0 RX \u2192 SN1 (2-step planar carbocation, racemic); Aldehyde/Ketone + HCN \u2192 NA (CN\u207b attacks \u03b4+ C=O).",
+        "Step 2 \u2014 Draw curly arrows strictly starting from a lone pair or covalent bond and pointing precisely to the receiving atom (or forming bond).",
+        "Step 3 \u2014 Label 'slow' on the rate-determining step, show all formal charges, dipoles (\u03b4+/\u03b4\u2212), and lone pairs on nucleophiles.",
+        "Step 4 \u2014 For ES of benzene: show electrophile generation (e.g. NO\u2082\u207a), draw the horseshoe-shaped carbocation covering 5 carbons with '+' inside, then H\u207a loss restoring aromaticity."
+      ],
+      "mark_scheme_rules": [
+        "In Free Radical Substitution (FRS), draw HALF-HEADED (fishhook) arrows and explicitly label Initiation, Propagation, Termination.",
+        "In SN2, show the pentavalent transition state inside square brackets with dashed partial C\u22efOH and C\u22efX bonds and overall '\u2212' charge."
+      ],
+      "common_traps": [
+        "Starting a curly arrow from a '+' charge instead of a bond or lone pair!",
+        "Forgetting trace NaOH/NaCN catalyst in Nucleophilic Addition of HCN (needed to generate strong nucleophile :CN\u207b)."
+      ],
+      "examples": [
+        {
+          "id": "S09-E1",
+          "source": "A-Level 2023 P2 Q5",
+          "school": "A-Level",
+          "year": 2023,
+          "paper": "P2",
+          "question_num": 5,
+          "topic": "Halogen Derivatives",
+          "marks": 4,
+          "qp_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "question": "Outline the SN1 mechanism for the hydrolysis of 2-bromo-2-methylpropane with aqueous NaOH, and explain why an optically active 3\u00b0 halogenoalkane gives a racemic mixture.",
+          "solution_steps": [
+            "Step 1 (slow): Heterolytic fission of C(\u03b4+)\u2013Br(\u03b4\u2212) bond (arrow from C\u2013Br bond to Br) forming trigonal planar (CH\u2083)\u2083C\u207a carbocation + Br\u207b. [M1 M1]",
+            "Step 2 (fast): Lone pair on :OH\u207b attacks the planar carbocation to form (CH\u2083)\u2083COH. [M1]",
+            "Because the carbocation intermediate is trigonal planar, :OH\u207b attacks equally from above and below the plane \u2192 50:50 racemic mixture (optically inactive). [B1]"
+          ],
+          "final_answer": "2-step SN1 via trigonal planar carbocation \u2192 racemic mixture",
+          "examiner_note": "Always label 'slow' on C\u2013Br cleavage and 'fast' on nucleophilic attack.",
+          "diagram_id": "chem_sn1_sn2_profile"
+        },
+        {
+          "id": "S09-E2",
+          "source": "HCI 2025 Prelim P3 Q3",
+          "school": "HCI",
+          "year": 2025,
+          "paper": "P3",
+          "question_num": 3,
+          "topic": "Carbonyl Compounds",
+          "marks": 4,
+          "qp_file": "JCs/HCI/2025/HCI_2025_P3_QP.pdf",
+          "ans_file": "JCs/HCI/2025/HCI_2025_P3_Ans.pdf",
+          "question": "Outline the nucleophilic addition mechanism of propanal with HCN and trace NaCN.",
+          "solution_steps": [
+            "Step 1 (slow): Lone pair on :CN\u207b attacks \u03b4+ carbonyl carbon of CH\u2083CH\u2082C(\u03b4+)=O(\u03b4\u2212); \u03c0-bond electrons shift onto O to form tetrahedral alkoxide intermediate CH\u2083CH\u2082CH(CN)O\u207b. [M1 M1]",
+            "Step 2 (fast): Lone pair on O\u207b abstracts H\u207a from H\u2013CN (bond breaks to CN\u207b) forming 2-hydroxybutanenitrile + regenerated :CN\u207b catalyst. [M1 A1]"
+          ],
+          "final_answer": "2-step nucleophilic addition forming racemic 2-hydroxybutanenitrile",
+          "examiner_note": "Note: propanal has a trigonal planar C=O, so CN\u207b attacks equally from both faces giving a racemic mixture!"
+        }
+      ],
+      "pillar_name": "Organic Mechanisms & Reactivity",
+      "pillar_roman": "III",
+      "pillar_color": "#5C8534",
+      "stats": {
+        "primary_count": 198,
+        "appearance_count": 289,
+        "share_pct": 10.4,
+        "by_paper": {
+          "P1": 185,
+          "P2": 44,
+          "P3": 60
+        },
+        "by_source": {
+          "alevel": 26,
+          "jc": 263
+        },
+        "top_topics": [
+          {
+            "name": "Hydrocarbons",
+            "count": 82
+          },
+          {
+            "name": "Halogen Derivatives",
+            "count": 44
+          },
+          {
+            "name": "Reaction Kinetics",
+            "count": 42
+          }
+        ]
+      }
+    },
+    {
+      "id": "S10",
+      "pillar": "organic",
+      "title": "Acidity, Basicity & Electronic Effects (Inductive vs Resonance)",
+      "tagline": "Judge acidity by conjugate-base anion stability (dispersal of \u2212 charge); judge basicity by availability of the nitrogen lone pair to accept H\u207a.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.6 Hydroxy",
+        "11.8 Carboxylic Acids",
+        "11.9 Nitrogen Compounds"
+      ],
+      "trigger_cues": [
+        "Compare acidity of carboxylic acid > phenol > water > ethanol, or substituted benzoic acids/phenols.",
+        "Compare basicity of aliphatic amine > NH\u2083 > phenylamine > amide, or draw amino acid species at pH 2, pI, pH 12."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Acidity template: compare stability of conjugate base R\u2013O\u207b. Electron-withdrawing groups (\u2013Cl, \u2013NO\u2082) or \u03c0-delocalisation disperse negative charge \u2192 stabilise anion \u2192 stronger acid.",
+        "Step 2 \u2014 Carboxylic acid > Phenol > H\u2082O > Ethanol: RCOO\u207b delocalises \u2212 over TWO electronegative O atoms; phenoxide delocalises \u2212 into benzene ring; ethoxide has electron-donating alkyl group intensifying \u2212 charge.",
+        "Step 3 \u2014 Basicity template: compare availability of N lone pair. Alkyl groups donate e\u207b inductively (more available); in phenylamine/amides, N lone pair delocalises into benzene ring / C=O \u03c0-system (less available \u2192 amides are neutral!).",
+        "Step 4 \u2014 Amino acids: at low pH (< pI) fully protonated (+); at pI zwitterion (0); at high pH (> pI) fully deprotonated (\u2212)."
+      ],
+      "mark_scheme_rules": [
+        "Specify 'lone pair on N atom is delocalised into the benzene ring / C=O \u03c0-electron cloud, making it LESS AVAILABLE to accept a proton (H\u207a)'.",
+        "Never confuse 'charge is delocalised' with 'electron-donating alkyl group intensifies negative charge on O\u207b'."
+      ],
+      "common_traps": [
+        "Claiming phenol is more acidic than ethanoic acid (pKa: RCOOH ~4.8, phenol ~10, H\u2082O ~15.7, EtOH ~16).",
+        "Forgetting that amides are NEUTRAL (do not react with dilute HCl at room temperature!)."
+      ],
+      "examples": [
+        {
+          "id": "S10-E1",
+          "source": "A-Level 2024 P2 Q4",
+          "school": "A-Level",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 4,
+          "topic": "Hydroxy Compounds",
+          "marks": 3,
+          "qp_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "ans_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "question": "Arrange ethanol, water, and phenol in order of increasing acidity and explain your answer.",
+          "solution_steps": [
+            "Order of increasing acidity: ethanol < water < phenol. [B1]",
+            "In phenoxide (C\u2086H\u2085O\u207b), the lone pair on O delocalises into the benzene \u03c0-ring, dispersing the negative charge and stabilising the anion \u21d2 phenol dissociates most readily. [B1]",
+            "In ethoxide (CH\u2083CH\u2082O\u207b), the electron-donating ethyl group intensifies the negative charge on O, destabilising the anion relative to OH\u207b \u21d2 ethanol is weakest. [B1]"
+          ],
+          "final_answer": "Ethanol < Water < Phenol",
+          "examiner_note": "Always frame acidity in terms of stability of the CONJUGATE BASE (anion)."
+        },
+        {
+          "id": "S10-E2",
+          "source": "VJC 2024 Prelim P3 Q4",
+          "school": "VJC",
+          "year": 2024,
+          "paper": "P3",
+          "question_num": 4,
+          "topic": "Nitrogen Compounds",
+          "marks": 3,
+          "qp_file": "JCs/VJC/2024/VJC_2024_P3_QP.pdf",
+          "ans_file": "JCs/VJC/2024/VJC_2024_P3_Ans.pdf",
+          "question": "Explain why ethylamine is a stronger base than phenylamine, while ethanamide is neutral.",
+          "solution_steps": [
+            "In ethylamine, the electron-donating ethyl group increases electron density on N, making the N lone pair more available to accept H\u207a. [B1]",
+            "In phenylamine, the N lone pair delocalises into the benzene ring \u03c0-system, reducing its availability to accept H\u207a. [B1]",
+            "In ethanamide, the N lone pair delocalises extensively into the strongly electronegative C=O group, making it unavailable to accept H\u207a (neutral). [B1]"
+          ],
+          "final_answer": "Ethylamine > Phenylamine > Ethanamide (neutral)",
+          "examiner_note": "Use the exact phrase 'availability of the lone pair on the nitrogen atom to accept a proton'."
+        }
+      ],
+      "pillar_name": "Organic Mechanisms & Reactivity",
+      "pillar_roman": "III",
+      "pillar_color": "#5C8534",
+      "stats": {
+        "primary_count": 80,
+        "appearance_count": 149,
+        "share_pct": 5.4,
+        "by_paper": {
+          "P1": 115,
+          "P2": 19,
+          "P3": 15
+        },
+        "by_source": {
+          "alevel": 15,
+          "jc": 134
+        },
+        "top_topics": [
+          {
+            "name": "Nitrogen Compounds",
+            "count": 48
+          },
+          {
+            "name": "Hydroxy Compounds",
+            "count": 29
+          },
+          {
+            "name": "Acid-Base Equilibria",
+            "count": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "S11",
+      "pillar": "organic",
+      "title": "Distinguishing Chemical Tests & Positive/Negative Observations",
+      "tagline": "State exact reagents + conditions (heat/warm/r.t.), give BOTH the positive observation AND the negative observation ('no visible change') for the second compound.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.4\u201311.9 Functional Group Tests"
+      ],
+      "trigger_cues": [
+        "'Suggest a simple chemical test to distinguish between compound X and compound Y.'",
+        "Identifying CH\u2083CO\u2013 / CH\u2083CH(OH)\u2013 (iodoform), aldehyde vs ketone (Tollens'/Fehling's), phenol (FeCl\u2083 / Br\u2082(aq)), or R\u2013Cl vs Ar\u2013Cl (AgNO\u2083)."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Pick the cleanest, single-step visual test that reacts with ONE compound and gives NO reaction with the other.",
+        "Step 2 \u2014 Memorise the Big 8: (1) C=C: Br\u2082(aq)/CCl\u2084 decolourises; (2) Aldehyde/Ketone: 2,4-DNPH orange ppt; (3) Aldehyde only: Tollens' silver mirror (aliphatic also gives Fehling's brick-red ppt); (4) CH\u2083CO\u2013 / CH\u2083CH(OH)\u2013: I\u2082(aq), NaOH(aq), warm \u2192 pale yellow ppt CHI\u2083; (5) Phenol: neutral FeCl\u2083(aq) violet complex OR Br\u2082(aq) white ppt; (6) RCOOH: Na\u2082CO\u2083(aq) effervescence (CO\u2082 gives white ppt with limewater); (7) R\u2013X: NaOH(aq) heat, acidify HNO\u2083, AgNO\u2083(aq) \u2192 AgCl white / AgBr cream / AgI yellow ppt; (8) 1\u00b0/2\u00b0 alcohol: K\u2082Cr\u2082O\u2087/H\u2082SO\u2084 heat \u2192 orange to green.",
+        "Step 3 \u2014 Write BOTH observations explicitly: 'Compound A gives [observation]; Compound B gives no [observation] / remains [initial colour].'"
+      ],
+      "mark_scheme_rules": [
+        "For AgNO\u2083 halide test after NaOH(aq) hydrolysis, you MUST include 'acidify with excess dilute HNO\u2083' (to prevent Ag\u2082O brown ppt!).",
+        "Always state 'warm' for Tollens', Fehling's, and iodoform tests."
+      ],
+      "common_traps": [
+        "Using Fehling's solution to test benzaldehyde (aromatic aldehydes do NOT react with Fehling's\u2014use Tollens'!).",
+        "Omitting the negative observation for the second compound (costs 1 full mark)."
+      ],
+      "examples": [
+        {
+          "id": "S11-E1",
+          "source": "RI 2024 Prelim P2 Q5",
+          "school": "RI",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 5,
+          "topic": "Carbonyl Compounds",
+          "marks": 2,
+          "qp_file": "JCs/RI/2024/RI_2024_P2_QP.pdf",
+          "ans_file": "JCs/RI/2024/RI_2024_P2_Ans.pdf",
+          "question": "State a simple chemical test to distinguish between pentan-2-one and pentan-3-one, stating the observations for each.",
+          "solution_steps": [
+            "Reagent & condition: Add aqueous I\u2082 and aqueous NaOH, and warm (iodoform test). [B1]",
+            "Observations: Pentan-2-one (contains CH\u2083CO\u2013) forms a pale yellow precipitate of CHI\u2083; pentan-3-one gives no pale yellow precipitate. [B1]"
+          ],
+          "final_answer": "Warm I\u2082(aq) + NaOH(aq): pentan-2-one \u2192 pale yellow ppt; pentan-3-one \u2192 no ppt",
+          "examiner_note": "Both are ketones so 2,4-DNPH fails (both orange ppt) and Tollens' fails (both negative) \u2014 iodoform is uniquely selective!"
+        },
+        {
+          "id": "S11-E2",
+          "source": "DHS 2025 Prelim P2 Q4",
+          "school": "DHS",
+          "year": 2025,
+          "paper": "P2",
+          "question_num": 4,
+          "topic": "Halogen Derivatives",
+          "marks": 2,
+          "qp_file": "JCs/DHS/2025/DHS_2025_P2_QP.pdf",
+          "ans_file": "JCs/DHS/2025/DHS_2025_P2_Ans.pdf",
+          "question": "Describe a chemical test to distinguish between chloroethane and chlorobenzene.",
+          "solution_steps": [
+            "Reagent & condition: Heat with NaOH(aq), cool, acidify with excess dilute HNO\u2083(aq), then add AgNO\u2083(aq). [B1]",
+            "Observations: Chloroethane forms a white precipitate (AgCl); chlorobenzene gives no white precipitate (C\u2013Cl has partial double bond character). [B1]"
+          ],
+          "final_answer": "NaOH(aq) heat \u2192 excess HNO\u2083 \u2192 AgNO\u2083(aq): chloroethane gives white ppt; chlorobenzene gives no ppt",
+          "examiner_note": "Skipping the HNO\u2083 acidification step forfeits the reagent mark because OH\u207b precipitates brown Ag\u2082O."
+        }
+      ],
+      "pillar_name": "Organic Mechanisms & Reactivity",
+      "pillar_roman": "III",
+      "pillar_color": "#5C8534",
+      "stats": {
+        "primary_count": 101,
+        "appearance_count": 202,
+        "share_pct": 7.3,
+        "by_paper": {
+          "P1": 138,
+          "P2": 26,
+          "P3": 38
+        },
+        "by_source": {
+          "alevel": 5,
+          "jc": 197
+        },
+        "top_topics": [
+          {
+            "name": "Carbonyl Compounds",
+            "count": 54
+          },
+          {
+            "name": "Solubility Equilibria",
+            "count": 21
+          },
+          {
+            "name": "Transition Elements",
+            "count": 19
+          }
+        ]
+      }
+    },
+    {
+      "id": "S12",
+      "pillar": "organic",
+      "title": "Stereoisomerism, Chiral Centres & Hybridisation Counting",
+      "tagline": "Count stereoisomers systematically via 2\u207f (subtracting meso symmetries!), verify BOTH cis-trans conditions, and match sp\u00b3/sp\u00b2/sp to 4/3/2 \u03c3-domains.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.1 Introduction",
+        "11.2 Isomerism"
+      ],
+      "trigger_cues": [
+        "'State the total number of stereoisomers of compound X' or 'Draw the pair of enantiomers in 3D wedge-dash form.'",
+        "State hybridisation and bond angles of labelled carbons in a complex drug/biomolecule."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Chiral centre check: carbon bonded to 4 DIFFERENT groups (never double-bonded C, never \u2013CH\u2082\u2013 or \u2013CH\u2083!).",
+        "Step 2 \u2014 Cis-trans check: restricted rotation (C=C or ring) AND each C of the C=C bonded to two DIFFERENT groups.",
+        "Step 3 \u2014 Total stereoisomers = 2^(chiral + cis-trans), minus any internal plane-of-symmetry meso duplicates!",
+        "Step 4 \u2014 Hybridisation: 4 \u03c3-bonds (0 \u03c0) \u2192 sp\u00b3 (109.5\u00b0); 3 \u03c3-bonds (1 \u03c0) \u2192 sp\u00b2 (120\u00b0); 2 \u03c3-bonds (2 \u03c0) \u2192 sp (180\u00b0)."
+      ],
+      "mark_scheme_rules": [
+        "When drawing 3D enantiomers, show a dashed mirror plane, exact wedge/dash bonds, and connect bonds directly to the bonded atom (e.g. HO\u2013C, not OH\u2013C on the left)."
+      ],
+      "common_traps": [
+        "Counting a C=C in a small ring (\u2264 7 carbons) as showing cis-trans isomerism (trans-cyclohexene is too strained!).",
+        "Missing an internal plane of symmetry in symmetrical diols like tartaric acid (3 stereoisomers, NOT 4!)."
+      ],
+      "examples": [
+        {
+          "id": "S12-E1",
+          "source": "NYJC 2025 Prelim P1 Q20",
+          "school": "NYJC",
+          "year": 2025,
+          "paper": "P1",
+          "question_num": 20,
+          "topic": "Organic Intro & Isomerism",
+          "marks": 1,
+          "qp_file": "JCs/NYJC/2025/NYJC_2025_P1_QP.pdf",
+          "ans_file": "JCs/NYJC/2025/NYJC_2025_P1_QP.pdf",
+          "question": "How many stereoisomers exist for CH\u2083CH=CHCH(OH)CH\u2083?",
+          "solution_steps": [
+            "C2=C3 has two different groups on C2 (H, CH\u2083) and on C3 (H, CH(OH)CH\u2083) \u2192 1 cis-trans unit. [B1]",
+            "C4 is bonded to H, OH, CH\u2083, and \u2013CH=CHCH\u2083 (4 different groups) \u2192 1 chiral centre. No internal symmetry \u21d2 2^(1+1) = 4 stereoisomers. [A1]"
+          ],
+          "final_answer": "4 stereoisomers",
+          "examiner_note": "Always check BOTH C=C units AND chiral centres in the same molecule!"
+        },
+        {
+          "id": "S12-E2",
+          "source": "SAJC 2024 Prelim P2 Q5",
+          "school": "SAJC",
+          "year": 2024,
+          "paper": "P2",
+          "question_num": 5,
+          "topic": "Organic Intro & Isomerism",
+          "marks": 2,
+          "qp_file": "JCs/SAJC/2024/SAJC_2024_P2_QP.pdf",
+          "ans_file": "JCs/SAJC/2024/SAJC_2024_P2_Ans.pdf",
+          "question": "State the hybridisation and bond angle around the nitrile carbon in CH\u2083C\u2261N and the carbonyl carbon in CH\u2083CHO.",
+          "solution_steps": [
+            "In CH\u2083C\u2261N, the nitrile C has 2 \u03c3-bonds and 2 \u03c0-bonds \u21d2 sp hybridised, linear (180\u00b0). [B1]",
+            "In CH\u2083CHO, the carbonyl C has 3 \u03c3-bonds and 1 \u03c0-bond \u21d2 sp\u00b2 hybridised, trigonal planar (120\u00b0). [B1]"
+          ],
+          "final_answer": "\u2013C\u2261N: sp (180\u00b0); \u2013CHO: sp\u00b2 (120\u00b0)",
+          "examiner_note": "Count \u03c3-bonds + lone pairs to determine hybridisation instantly."
+        }
+      ],
+      "pillar_name": "Organic Mechanisms & Reactivity",
+      "pillar_roman": "III",
+      "pillar_color": "#5C8534",
+      "stats": {
+        "primary_count": 90,
+        "appearance_count": 142,
+        "share_pct": 5.1,
+        "by_paper": {
+          "P1": 114,
+          "P2": 17,
+          "P3": 11
+        },
+        "by_source": {
+          "alevel": 6,
+          "jc": 136
+        },
+        "top_topics": [
+          {
+            "name": "Organic Intro & Isomerism",
+            "count": 105
+          },
+          {
+            "name": "Hydrocarbons",
+            "count": 6
+          },
+          {
+            "name": "Halogen Derivatives",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "S13",
+      "pillar": "synthesis",
+      "title": "Organic Structure Elucidation (DBE + Clue-to-Fragment Matrix)",
+      "tagline": "Compute Degree of Unsaturation (DBE) first to spot benzene rings immediately, then map every reagent clue to a structural fragment before assembling.",
+      "papers": [
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.4\u201311.9 Cross-Topic Organic Elucidation"
+      ],
+      "trigger_cues": [
+        "'Compound A, C\u2089H\u2081\u2080O\u2082, reacts with...' \u2014 deduce structures of A, B, C, D and explain every reaction.",
+        "Hot acidified KMnO\u2084 oxidative cleavage giving CO\u2082 + ketone + carboxylic acid."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Calculate DBE = C + 1 \u2212 (H + X \u2212 N)/2. DBE \u2265 4 with high C:H ratio strongly signals a benzene ring (DBE = 4).",
+        "Step 2 \u2014 Build a 2-column deduction table: [Experimental Clue] \u2192 [Reaction Type + Functional Group Deduced].",
+        "Step 3 \u2014 Decode hot acidified KMnO\u2084 cleavage products backwards: CO\u2082 \u2190 =CH\u2082; RCOOH \u2190 =CHR; R\u2082C=O \u2190 =CR\u2082; benzoic acid \u2190 alkylbenzene side-chain.",
+        "Step 4 \u2014 Assemble fragments, then verify EVERY molecular formula, chiral centre, and reaction observation against your proposed structure!"
+      ],
+      "mark_scheme_rules": [
+        "In 'explain the reactions' elucidation questions, name BOTH the type of reaction (e.g. alkaline hydrolysis, electrophilic substitution) AND the functional group present.",
+        "Draw unambiguous structural/skeletal formulae matching the exact molecular formula given."
+      ],
+      "common_traps": [
+        "Forgetting that NaOH(aq) reacts with BOTH \u2013COOH and phenolic \u2013OH, whereas Na\u2082CO\u2083(aq) reacts ONLY with \u2013COOH!",
+        "Overlooking that CO\u2082 from hot KMnO\u2084 can come from either terminal =CH\u2082 OR ethanedioic acid (HOOC\u2013COOH) oxidation."
+      ],
+      "examples": [
+        {
+          "id": "S13-E1",
+          "source": "A-Level 2023 P3 Q5",
+          "school": "A-Level",
+          "year": 2023,
+          "paper": "P3",
+          "question_num": 5,
+          "topic": "Hydrocarbons",
+          "marks": 5,
+          "qp_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2023/ALevel_2023_P1-3_Ans_NJC.pdf",
+          "question": "Alkene X (C\u2086H\u2081\u2082) undergoes oxidative cleavage with hot acidified KMnO\u2084 to yield propanone (CH\u2083COCH\u2083) and propanoic acid (CH\u2083CH\u2082COOH) as the only organic products. Deduce the structure of X and state whether it exhibits cis-trans isomerism.",
+          "solution_steps": [
+            "C\u2086H\u2081\u2082 has DBE = 6 + 1 \u2212 6 = 1 (one C=C double bond, acyclic). [B1]",
+            "Propanone (CH\u2083)\u2082C=O comes from (CH\u2083)\u2082C= fragment; propanoic acid CH\u2083CH\u2082COOH comes from =CHCH\u2082CH\u2083 fragment. [M1 M1]",
+            "Join fragments: X is (CH\u2083)\u2082C=CHCH\u2082CH\u2083 (2-methylpent-2-ene). [A1]",
+            "Since C2 carries two identical \u2013CH\u2083 groups, X does NOT exhibit cis-trans isomerism. [B1]"
+          ],
+          "final_answer": "X = (CH\u2083)\u2082C=CHCH\u2082CH\u2083 (2-methylpent-2-ene); no cis-trans isomerism",
+          "examiner_note": "Verify total carbons: 3 + 3 = 6 carbons, formula C\u2086H\u2081\u2082 \u2014 exact match!"
+        },
+        {
+          "id": "S13-E2",
+          "source": "RI 2025 Prelim P3 Q4",
+          "school": "RI",
+          "year": 2025,
+          "paper": "P3",
+          "question_num": 4,
+          "topic": "Carboxylic Acids & Derivatives",
+          "marks": 5,
+          "qp_file": "JCs/RI/2025/RI_2025_P3_QP.pdf",
+          "ans_file": "JCs/RI/2025/RI_2025_P3_Ans.pdf",
+          "question": "Compound P (C\u2088H\u2088O\u2082) is insoluble in Na\u2082CO\u2083(aq) but dissolves in hot NaOH(aq). Acidification of the cooled mixture yields phenol (C\u2086H\u2085OH) and ethanoic acid (CH\u2083COOH). Deduce P and explain all observations.",
+          "solution_steps": [
+            "DBE = 8 + 1 \u2212 4 = 5 (benzene ring = 4 + one C=O = 1). [B1]",
+            "Insoluble in Na\u2082CO\u2083(aq) \u21d2 no \u2013COOH group. [B1]",
+            "Alkaline hydrolysis with hot NaOH(aq) followed by acidification gives phenol + ethanoic acid \u21d2 P is an ester (phenyl ethanoate, CH\u2083COOC\u2086H\u2085). [M1 A1]",
+            "Note: phenyl ethanoate is synthesised from CH\u2083COCl + phenol (NOT directly from CH\u2083COOH + phenol). [B1]"
+          ],
+          "final_answer": "P = CH\u2083COOC\u2086H\u2085 (phenyl ethanoate)",
+          "examiner_note": "Hot NaOH(aq) converts both products to phenoxide and ethanoate salts, which are protonated upon acidification."
+        }
+      ],
+      "pillar_name": "Elucidation, Synthesis & Polymers",
+      "pillar_roman": "IV",
+      "pillar_color": "#8A5BA6",
+      "stats": {
+        "primary_count": 3,
+        "appearance_count": 21,
+        "share_pct": 0.8,
+        "by_paper": {
+          "P1": 0,
+          "P2": 9,
+          "P3": 12
+        },
+        "by_source": {
+          "alevel": 2,
+          "jc": 19
+        },
+        "top_topics": [
+          {
+            "name": "Mole Concept & Stoichiometry",
+            "count": 3
+          },
+          {
+            "name": "Reaction Kinetics",
+            "count": 3
+          },
+          {
+            "name": "Organic Intro & Isomerism",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "S14",
+      "pillar": "synthesis",
+      "title": "Multi-Step Organic Synthesis & Directing-Group Routing",
+      "tagline": "Work retrosynthetically from target to starting material; check carbon-chain length change (+1C \u2192 KCN / HCN) and benzene directing order FIRST!",
+      "papers": [
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.4\u201311.9 Organic Synthesis"
+      ],
+      "trigger_cues": [
+        "'Suggest a 3-step synthesis of [target] from [starting material], stating all reagents, conditions, and intermediates.'",
+        "Disubstituted benzene synthesis where order of nitration/bromination/oxidation determines 2,4- vs 3-isomer."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Count carbons! +1 carbon? Route through R\u2013Br + KCN (ethanolic, heat) \u2192 R\u2013CN (then H\u207a/heat \u2192 RCOOH or LiAlH\u2084 \u2192 RCH\u2082NH\u2082), OR carbonyl + HCN \u2192 cyanohydrin.",
+        "Step 2 \u2014 For benzene derivatives, check directing effects: \u2013CH\u2083, \u2013OH, \u2013NH\u2082, \u2013Cl are 2,4-directing; \u2013NO\u2082, \u2013COOH, \u2013CHO, \u2013CN are 3-directing. Sequence steps so the existing group directs the incoming electrophile to the RIGHT position!",
+        "Step 3 \u2014 Protect/avoid unwanted side reactions: e.g. use NaBH\u2084 (selective for C=O, spares C=C and \u2013COOR) vs LiAlH\u2084 (reduces almost everything except C=C!).",
+        "Step 4 \u2014 Write exact reagents, solvent, and temperature for EVERY arrow (e.g. 'conc. HNO\u2083, conc. H\u2082SO\u2084, 55 \u00b0C')."
+      ],
+      "mark_scheme_rules": [
+        "Never use H\u2082/Ni when you need to preserve a C=C or benzene ring while reducing a ketone\u2014use NaBH\u2084 in ethanol/water!",
+        "Do NOT oxidise \u2013CH\u2083 to \u2013COOH BEFORE nitrating if you want the 4-nitro isomer (nitrate methylbenzene FIRST, then oxidise!)."
+      ],
+      "common_traps": [
+        "Forgetting 'ethanolic' for KCN/NaOH elimination or 'dry ether' for LiAlH\u2084.",
+        "Attempting direct esterification of phenol + RCOOH (must convert RCOOH \u2192 RCOCl with SOCl\u2082/PCl\u2085 first!)."
+      ],
+      "examples": [
+        {
+          "id": "S14-E1",
+          "source": "A-Level 2024 P3 Q4",
+          "school": "A-Level",
+          "year": 2024,
+          "paper": "P3",
+          "question_num": 4,
+          "topic": "Hydrocarbons",
+          "marks": 4,
+          "qp_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "ans_file": "A-Level/2024/ALevel_2024_P1-3_Ans_RI.pdf",
+          "question": "Outline a 2-step synthesis of 3-nitrobenzoic acid from methylbenzene, vs 4-nitrobenzoic acid from methylbenzene.",
+          "solution_steps": [
+            "For 3-nitrobenzoic acid: Step 1: Hot acidified KMnO\u2084 (reflux) oxidises \u2013CH\u2083 \u2192 \u2013COOH (3-directing!). [M1]",
+            "Step 2: Conc. HNO\u2083, conc. H\u2082SO\u2084, heat (reflux) nitrates benzoic acid at the 3-position \u2192 3-nitrobenzoic acid. [A1]",
+            "For 4-nitrobenzoic acid: REVERSE the order! Step 1: Conc. HNO\u2083, conc. H\u2082SO\u2084, 30 \u00b0C nitrates methylbenzene (\u2013CH\u2083 is 2,4-directing) \u2192 4-nitromethylbenzene (separate isomer). [M1]",
+            "Step 2: Hot acidified KMnO\u2084 (reflux) oxidises \u2013CH\u2083 \u2192 \u2013COOH \u2192 4-nitrobenzoic acid. [A1]"
+          ],
+          "final_answer": "3-isomer: Oxidise \u2192 Nitrate; 4-isomer: Nitrate \u2192 Oxidise",
+          "examiner_note": "Controlling substituent order is the single highest-yield synthesis trick in H2 Chemistry."
+        },
+        {
+          "id": "S14-E2",
+          "source": "HCI 2024 Prelim P3 Q5",
+          "school": "HCI",
+          "year": 2024,
+          "paper": "P3",
+          "question_num": 5,
+          "topic": "Halogen Derivatives",
+          "marks": 3,
+          "qp_file": "JCs/HCI/2024/HCI_2024_P3_QP.pdf",
+          "ans_file": "JCs/HCI/2024/HCI_2024_P3_Ans.pdf",
+          "question": "Suggest a 2-step synthesis of propanoic acid (CH\u2083CH\u2082COOH) from bromoethane (CH\u2083CH\u2082Br).",
+          "solution_steps": [
+            "Notice carbon chain increases by +1 (2C \u2192 3C) \u21d2 use nitrile intermediate! [B1]",
+            "Step 1: CH\u2083CH\u2082Br + KCN in ethanol, heat under reflux \u2192 CH\u2083CH\u2082CN (propanenitrile). [M1]",
+            "Step 2: CH\u2083CH\u2082CN + dilute H\u2082SO\u2084(aq), heat under reflux \u2192 CH\u2083CH\u2082COOH. [A1]"
+          ],
+          "final_answer": "Step 1: ethanolic KCN, heat; Step 2: dilute H\u2082SO\u2084(aq), heat under reflux",
+          "examiner_note": "Never write 'aqueous KCN' (OH\u207b would cause hydrolysis to ethanol instead of substitution!)."
+        }
+      ],
+      "pillar_name": "Elucidation, Synthesis & Polymers",
+      "pillar_roman": "IV",
+      "pillar_color": "#8A5BA6",
+      "stats": {
+        "primary_count": 90,
+        "appearance_count": 184,
+        "share_pct": 6.6,
+        "by_paper": {
+          "P1": 0,
+          "P2": 65,
+          "P3": 119
+        },
+        "by_source": {
+          "alevel": 4,
+          "jc": 180
+        },
+        "top_topics": [
+          {
+            "name": "Acid-Base Equilibria",
+            "count": 24
+          },
+          {
+            "name": "Hydrocarbons",
+            "count": 19
+          },
+          {
+            "name": "Nitrogen Compounds",
+            "count": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "S15",
+      "pillar": "synthesis",
+      "title": "Acyl Derivative Reactivity, Hydrolysis & Peptide Cleavage",
+      "tagline": "Rank C\u2013Cl hydrolysis speed (Acyl > Alkyl > Aryl) by \u03b4+ on C and p\u2013\u03c0 overlap; hydrolyse esters/amides/peptides cleanly into exact acidic vs alkaline salt forms.",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.8 Carboxylic Acids & Derivatives",
+        "11.9 Nitrogen Compounds"
+      ],
+      "trigger_cues": [
+        "Explain relative ease of hydrolysis of ethanoyl chloride, chloroethane, and chlorobenzene.",
+        "Draw products of acid vs alkaline hydrolysis of an ester, amide, or tripeptide."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 C\u2013Cl hydrolysis ranking: Acyl chloride (most rapid: C bonded to two electronegative atoms O & Cl \u2192 very \u03b4+ C, sp\u00b2 less sterically hindered) > Alkyl chloride (moderate: polar C\u2013Cl) > Aryl chloride (inert: Cl lone pair delocalises into benzene ring \u2192 partial double bond character + ring repels nucleophile).",
+        "Step 2 \u2014 Acid hydrolysis (H\u2082SO\u2084/HCl, heat): esters \u2192 RCOOH + R'OH; amides/peptides \u2192 RCOOH + R'NH\u2083\u207a (protonated amine!).",
+        "Step 3 \u2014 Alkaline hydrolysis (NaOH(aq), heat): esters \u2192 RCOO\u207bNa\u207a + R'OH (phenols become ArO\u207bNa\u207a!); amides/peptides \u2192 RCOO\u207bNa\u207a + R'NH\u2082 (neutral amine!)."
+      ],
+      "mark_scheme_rules": [
+        "ALWAYS check the pH of the hydrolysis medium and protonate/deprotonate EVERY acidic (\u2013COOH, ArOH) and basic (\u2013NH\u2082) group accordingly!"
+      ],
+      "common_traps": [
+        "Drawing neutral \u2013COOH in alkaline hydrolysis or neutral \u2013NH\u2082 in acid hydrolysis (loses 1 mark every time!).",
+        "Forgetting that phenolic \u2013OH is also deprotonated to \u2013O\u207b in NaOH(aq)."
+      ],
+      "examples": [
+        {
+          "id": "S15-E1",
+          "source": "A-Level 2022 P2 Q6",
+          "school": "A-Level",
+          "year": 2022,
+          "paper": "P2",
+          "question_num": 6,
+          "topic": "Carboxylic Acids & Derivatives",
+          "marks": 3,
+          "qp_file": "A-Level/2022/ALevel_2022_P1-3_Ans_NJC.pdf",
+          "ans_file": "A-Level/2022/ALevel_2022_P1-3_Ans_NJC.pdf",
+          "question": "Explain why ethanoyl chloride hydrolyses violently with cold water, chloroethane requires heating with NaOH(aq), and chlorobenzene does not hydrolyse under either condition.",
+          "solution_steps": [
+            "Ethanoyl chloride: carbonyl C is bonded to two highly electronegative atoms (O and Cl), making it strongly \u03b4+ and trigonal planar (less sterically hindered) \u21d2 rapid nucleophilic attack by H\u2082O. [B1]",
+            "Chloroethane: C is bonded to only one electronegative Cl atom (less \u03b4+ than acyl C) \u21d2 slower SN2 hydrolysis requiring OH\u207b and heat. [B1]",
+            "Chlorobenzene: lone pair on Cl delocalises into the benzene ring, giving the C\u2013Cl bond partial double bond character (stronger) and electron-rich ring repels nucleophiles \u21d2 inert. [B1]"
+          ],
+          "final_answer": "Acyl chloride > Alkyl chloride > Aryl chloride",
+          "examiner_note": "All 3 structural reasons (strongly \u03b4+ C, single \u03b4+ C, partial double bond character) are required for full marks."
+        },
+        {
+          "id": "S15-E2",
+          "source": "EJC 2025 Prelim P2 Q5",
+          "school": "EJC",
+          "year": 2025,
+          "paper": "P2",
+          "question_num": 5,
+          "topic": "Nitrogen Compounds",
+          "marks": 3,
+          "qp_file": "JCs/EJC/2025/EJC_2025_P2_QP.pdf",
+          "ans_file": "JCs/EJC/2025/EJC_2025_P2_Ans.pdf",
+          "question": "Draw the organic products formed when the dipeptide H\u2082N\u2013CH(CH\u2083)\u2013CONH\u2013CH\u2082\u2013COOH is heated under reflux with (a) excess HCl(aq) and (b) excess NaOH(aq).",
+          "solution_steps": [
+            "Hydrolysis cleaves the peptide (\u2013CONH\u2013) bond into alanine and glycine. [M1]",
+            "(a) In excess HCl(aq) (acidic): both amine groups are protonated \u21d2 H\u2083N\u207a\u2013CH(CH\u2083)\u2013COOH and H\u2083N\u207a\u2013CH\u2082\u2013COOH. [A1]",
+            "(b) In excess NaOH(aq) (alkaline): both acid groups are deprotonated \u21d2 H\u2082N\u2013CH(CH\u2083)\u2013COO\u207b and H\u2082N\u2013CH\u2082\u2013COO\u207b. [A1]"
+          ],
+          "final_answer": "(a) +H\u2083N\u2013CH(CH\u2083)\u2013COOH & +H\u2083N\u2013CH\u2082\u2013COOH; (b) H\u2082N\u2013CH(CH\u2083)\u2013COO\u207b & H\u2082N\u2013CH\u2082\u2013COO\u207b",
+          "examiner_note": "Never draw the zwitterion form in strongly acidic or strongly alkaline hydrolysis!"
+        }
+      ],
+      "pillar_name": "Elucidation, Synthesis & Polymers",
+      "pillar_roman": "IV",
+      "pillar_color": "#8A5BA6",
+      "stats": {
+        "primary_count": 107,
+        "appearance_count": 194,
+        "share_pct": 7.0,
+        "by_paper": {
+          "P1": 162,
+          "P2": 16,
+          "P3": 16
+        },
+        "by_source": {
+          "alevel": 21,
+          "jc": 173
+        },
+        "top_topics": [
+          {
+            "name": "Carboxylic Acids & Derivatives",
+            "count": 52
+          },
+          {
+            "name": "Nitrogen Compounds",
+            "count": 31
+          },
+          {
+            "name": "Carbonyl Compounds",
+            "count": 23
+          }
+        ]
+      }
+    },
+    {
+      "id": "S16",
+      "pillar": "synthesis",
+      "title": "Polymers: Addition vs Condensation, Monomers & Recycling (9476)",
+      "tagline": "Inspect the polymer backbone FIRST: all-carbon chain \u2192 Addition polymer (break C\u2013C to restore C=C); ester/amide links in backbone \u2192 Condensation polymer (biodegradable via hydrolysis).",
+      "papers": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "notes_chapters": [
+        "11.10 Polymers (9476 Syllabus)"
+      ],
+      "trigger_cues": [
+        "Given a polymer repeat unit, deduce the monomer(s) and type of polymerisation (addition vs condensation).",
+        "Compare biodegradability, intermolecular forces (e.g. Kevlar/Nylon H-bonds vs LDPE/HDPE), and mechanical vs chemical recycling."
+      ],
+      "step_by_step": [
+        "Step 1 \u2014 Backbone check: purely \u2013C\u2013C\u2013 backbone \u21d2 Addition polymer (collapse 2 adjacent backbone carbons back into C=C). Contains \u2013COO\u2013 (polyester) or \u2013CONH\u2013 (polyamide) \u21d2 Condensation polymer (cleave C\u2013O or C\u2013N and restore H\u2082O/HCl!).",
+        "Step 2 \u2014 Properties via IMFs: HDPE (unbranched, close packing \u2192 stronger id\u2013id, higher m.p.) vs LDPE (branched); Nylon/Kevlar (extensive intermolecular H-bonds between C=O and N\u2013H \u2192 high tensile strength).",
+        "Step 3 \u2014 Biodegradability: polyesters and polyamides have polar C\u2013O / C\u2013N links susceptible to acid/base/enzymatic hydrolysis; poly(alkenes) have strong non-polar C\u2013C / C\u2013H bonds \u21d2 non-biodegradable.",
+        "Step 4 \u2014 Recycling (9476): mechanical recycling (melt & remould thermoplastics; degrades chain length) vs chemical recycling (depolymerise back to monomers/feedstock)."
+      ],
+      "mark_scheme_rules": [
+        "When drawing a polymer repeat unit, ALWAYS include the trailing extension bonds passing through the square brackets with subscript 'n'.",
+        "Name the exact small molecule eliminated in condensation polymerisation (H\u2082O for diacid + diol/diamine; HCl for diacyl chloride)."
+      ],
+      "common_traps": [
+        "Drawing an extra C atom or missing a trailing bond on a repeat unit.",
+        "Claiming addition polymers like poly(ethene) are biodegradable via hydrolysis."
+      ],
+      "examples": [
+        {
+          "id": "S16-E1",
+          "source": "RI 2026 Prelim P2 Q6",
+          "school": "RI",
+          "year": 2026,
+          "paper": "P2",
+          "question_num": 6,
+          "topic": "Polymers",
+          "marks": 3,
+          "qp_file": "JCs/RI/2026/RI_2026_P2_QP.pdf",
+          "ans_file": "JCs/RI/2026/RI_2026_P2_Ans.pdf",
+          "question": "Nylon-6,6 is made from hexane-1,6-diamine and hexanedioic acid. Draw one repeat unit of Nylon-6,6, state the type of polymerisation, and explain why it is biodegradable.",
+          "solution_steps": [
+            "Type: Condensation polymerisation (eliminating H\u2082O). [B1]",
+            "Repeat unit: \u2013[NH\u2013(CH\u2082)\u2086\u2013NH\u2013CO\u2013(CH\u2082)\u2084\u2013CO]\u2013 (with trailing bonds outside brackets). [B1]",
+            "Biodegradability: Contains polar amide (\u2013CONH\u2013) linkages that can undergo hydrolysis (by acids, alkalis, or enzymes) into smaller soluble monomers. [B1]"
+          ],
+          "final_answer": "\u2013[NH(CH\u2082)\u2086NHCO(CH\u2082)\u2084CO]\u2013; condensation; amide links undergo hydrolysis",
+          "examiner_note": "High-priority 2026 Syllabus 9476 addition \u2014 always link biodegradability directly to hydrolysis of ester/amide bonds."
+        },
+        {
+          "id": "S16-E2",
+          "source": "HCI 2026 Prelim P1 Q28",
+          "school": "HCI",
+          "year": 2026,
+          "paper": "P1",
+          "question_num": 28,
+          "topic": "Polymers",
+          "marks": 1,
+          "qp_file": "JCs/HCI/2026/HCI_2026_P1_QP.pdf",
+          "ans_file": "JCs/HCI/2026/HCI_2026_P1_Ans.pdf",
+          "question": "Which statement correctly explains why Kevlar has much higher tensile strength than poly(ethene)?",
+          "solution_steps": [
+            "Kevlar chains are rigid (para-substituted benzene rings) and pack closely, forming extensive intermolecular hydrogen bonds between \u2013NH\u2013 and \u2013C=O groups, whereas poly(ethene) only has weaker id\u2013id interactions. [B1]"
+          ],
+          "final_answer": "Extensive intermolecular hydrogen bonding between rigid polyamide chains",
+          "examiner_note": "Connect polymer mechanical strength back to the exact Chemical Bonding IMF vocabulary!"
+        }
+      ],
+      "pillar_name": "Elucidation, Synthesis & Polymers",
+      "pillar_roman": "IV",
+      "pillar_color": "#8A5BA6",
+      "stats": {
+        "primary_count": 16,
+        "appearance_count": 31,
+        "share_pct": 1.1,
+        "by_paper": {
+          "P1": 17,
+          "P2": 9,
+          "P3": 5
+        },
+        "by_source": {
+          "alevel": 0,
+          "jc": 31
+        },
+        "top_topics": [
+          {
+            "name": "Polymers",
+            "count": 16
+          },
+          {
+            "name": "Chemical Bonding",
+            "count": 4
+          },
+          {
+            "name": "Nitrogen Compounds",
+            "count": 3
+          }
+        ]
+      }
+    }
+  ]
+}
